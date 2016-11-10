@@ -1,5 +1,4 @@
 Flasso tool provides a collection of graphics to facilitate the interpretation of results achieved via the fused lasso model.
-Fused lasso is a model for associating temporal or spatial features of input variable to the response variable in a **robust fashion**. The fusedlasso function function is available in genlasso package \ref{}.
 
 Unlike Lasso \ref{}, fused lasso is able to identify and keep correlated but informative features for predicting the response.
 
